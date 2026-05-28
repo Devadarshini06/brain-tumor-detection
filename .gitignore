@@ -1,0 +1,42 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebook and test cache
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local outputs and temp files
+outputs/
+*.log
+*.tmp
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Local helper files
+commands.txt
+
+# Optional extra training checkpoints
+models/saved_models/
+models/*.pth
+
+# Generated report artifacts
+report/assets/
+report/edited_paper_final_media/
+report/overleaf_paper/
+report/V2_media/
+report/**/*.docx
+report/**/*.png
+report/**/*.jpg
+report/**/*.jpeg
+report/**/*.zip
+report/**/*.tex
+report/**/*.md
+report/**/*.json
